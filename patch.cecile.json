@@ -1,0 +1,2720 @@
+{
+  "version": 2,
+  "nodes": [
+    {
+      "id": "a8cc1968247cc43f303008e83bfa2ccb",
+      "name": "clock",
+      "position": {
+        "x": 145,
+        "y": 177
+      }
+    },
+    {
+      "id": "b62b2e730ac14c82cc9e517f158278be",
+      "name": "clockdiv",
+      "position": {
+        "x": 395,
+        "y": 177
+      }
+    },
+    {
+      "id": "f1c5ae209367b472d733e108e1ebd5de",
+      "name": "clockmul",
+      "position": {
+        "x": 385,
+        "y": 432
+      }
+    },
+    {
+      "id": "227252ee81a354622afa4a9a35d8ddfa",
+      "name": "shift-register",
+      "position": {
+        "x": 664,
+        "y": 647
+      }
+    },
+    {
+      "id": "a699c445035a560e8c605e933f8d2a02",
+      "name": "noise",
+      "position": {
+        "x": 615,
+        "y": 341
+      },
+      "parentId": "cd3f997bf75737820cc6ed7d43ddc368"
+    },
+    {
+      "id": "7e681c5a6117ecf1ed3ca26d4e38cd4d",
+      "name": "filter",
+      "position": {
+        "x": 865,
+        "y": 341
+      },
+      "parentId": "cd3f997bf75737820cc6ed7d43ddc368"
+    },
+    {
+      "id": "673ae4fa6002a32cc42333fe8c16dd6e",
+      "name": "gain",
+      "position": {
+        "x": 1115,
+        "y": 341
+      },
+      "parentId": "cd3f997bf75737820cc6ed7d43ddc368"
+    },
+    {
+      "id": "b0e9b4ad708abdfff03ba8bd2e6639e8",
+      "name": "adsr",
+      "position": {
+        "x": 861,
+        "y": 500
+      },
+      "parentId": "cd3f997bf75737820cc6ed7d43ddc368"
+    },
+    {
+      "id": "88254452ee3eec70dc009d554c77d257",
+      "name": "euclid",
+      "position": {
+        "x": 729,
+        "y": 360
+      }
+    },
+    {
+      "id": "d1ec3ec56da66a76219ef83b7976210d",
+      "name": "gain",
+      "position": {
+        "x": 626,
+        "y": 569
+      },
+      "parentId": "cd3f997bf75737820cc6ed7d43ddc368"
+    },
+    {
+      "id": "8e9e7d4dbd4c4546f3e11aad77dc5591",
+      "name": "gain",
+      "position": {
+        "x": 1673,
+        "y": 320
+      },
+      "label": "master"
+    },
+    {
+      "id": "85233ba97ac5c933c891687d0843243d",
+      "name": "out",
+      "position": {
+        "x": 1674,
+        "y": 377
+      }
+    },
+    {
+      "id": "cd3f997bf75737820cc6ed7d43ddc368",
+      "name": "group",
+      "group": true,
+      "position": {
+        "x": 1042.4,
+        "y": 378.4
+      },
+      "label": "hh"
+    },
+    {
+      "id": "c26ec50b9dbaf957099d4606c5599037",
+      "name": "inlet",
+      "position": {
+        "x": 335,
+        "y": 341
+      },
+      "parentId": "cd3f997bf75737820cc6ed7d43ddc368"
+    },
+    {
+      "id": "f29bbdfda2bb5f54788c2b395a901ede",
+      "name": "inlet",
+      "position": {
+        "x": 335,
+        "y": 461
+      },
+      "parentId": "cd3f997bf75737820cc6ed7d43ddc368"
+    },
+    {
+      "id": "c619b448142e792c975fd86e462ad489",
+      "name": "outlet",
+      "position": {
+        "x": 1395,
+        "y": 341
+      },
+      "parentId": "cd3f997bf75737820cc6ed7d43ddc368"
+    },
+    {
+      "id": "adf43973687563a949f439dde8676a15",
+      "name": "chords",
+      "group": true,
+      "position": {
+        "x": 958,
+        "y": 679
+      }
+    },
+    {
+      "id": "10b7170bf2c886ba270ba660365136f3",
+      "name": "inlet",
+      "position": {
+        "x": 148.5,
+        "y": 193
+      },
+      "parentId": "adf43973687563a949f439dde8676a15",
+      "label": "note"
+    },
+    {
+      "id": "2452eec10d7b1fac37e75c8fb647ee2a",
+      "name": "gain",
+      "position": {
+        "x": 398.5,
+        "y": 193
+      },
+      "parentId": "adf43973687563a949f439dde8676a15",
+      "label": "range"
+    },
+    {
+      "id": "f857a108ec8dfe8ad57b2bf6b24f9b55",
+      "name": "quantizer",
+      "position": {
+        "x": 648.5,
+        "y": 193
+      },
+      "parentId": "adf43973687563a949f439dde8676a15"
+    },
+    {
+      "id": "a4545d2826e1214151cfb5d44f13901c",
+      "name": "quantizer",
+      "position": {
+        "x": 648.5,
+        "y": 332
+      },
+      "parentId": "adf43973687563a949f439dde8676a15"
+    },
+    {
+      "id": "bc06c77d56fe824bae710040ac2e7d79",
+      "name": "quantizer",
+      "position": {
+        "x": 648.5,
+        "y": 471
+      },
+      "parentId": "adf43973687563a949f439dde8676a15"
+    },
+    {
+      "id": "ceb58b0a13db010a2fcb66a0c528201c",
+      "name": "oscillator",
+      "position": {
+        "x": 898.5,
+        "y": 193
+      },
+      "parentId": "adf43973687563a949f439dde8676a15"
+    },
+    {
+      "id": "0a00b416a915aab6e0540ba3352f9e2c",
+      "name": "oscillator",
+      "position": {
+        "x": 898.5,
+        "y": 310
+      },
+      "parentId": "adf43973687563a949f439dde8676a15"
+    },
+    {
+      "id": "e7947b877aed1821400c76face6b4ca3",
+      "name": "oscillator",
+      "position": {
+        "x": 898.5,
+        "y": 427
+      },
+      "parentId": "adf43973687563a949f439dde8676a15"
+    },
+    {
+      "id": "bebf0b0912ea4db03483e3bb6617b7cb",
+      "name": "outlet",
+      "position": {
+        "x": 1581.5,
+        "y": 250
+      },
+      "parentId": "adf43973687563a949f439dde8676a15"
+    },
+    {
+      "id": "bd5076187281de35528e871d76a93230",
+      "name": "inlet",
+      "position": {
+        "x": 148.5,
+        "y": 650
+      },
+      "parentId": "adf43973687563a949f439dde8676a15",
+      "label": "gate"
+    },
+    {
+      "id": "d13ba4b2551e905e0c1eec3ee563a61f",
+      "name": "adsr",
+      "position": {
+        "x": 864.5,
+        "y": 652
+      },
+      "parentId": "adf43973687563a949f439dde8676a15"
+    },
+    {
+      "id": "d628a47b78aea4bb35c0cab3c6897e76",
+      "name": "gain",
+      "position": {
+        "x": 1135.5,
+        "y": 192.5
+      },
+      "parentId": "adf43973687563a949f439dde8676a15"
+    },
+    {
+      "id": "3f30991e2dbac745d8e046d24d77c91a",
+      "name": "filter",
+      "position": {
+        "x": 1351.5,
+        "y": 187.5
+      },
+      "parentId": "adf43973687563a949f439dde8676a15"
+    },
+    {
+      "id": "6447f08fe54dd4982a1897dc3d77e3b4",
+      "name": "gain",
+      "position": {
+        "x": 1581,
+        "y": 192
+      },
+      "parentId": "adf43973687563a949f439dde8676a15"
+    },
+    {
+      "id": "02368e12f88e56cdf77584debf66e41e",
+      "name": "constant",
+      "position": {
+        "x": 368,
+        "y": 332
+      },
+      "parentId": "adf43973687563a949f439dde8676a15"
+    },
+    {
+      "id": "1349ee07b4677f0b931dd0098ca9cc22",
+      "name": "oscillator",
+      "position": {
+        "x": 1172,
+        "y": 522
+      },
+      "parentId": "adf43973687563a949f439dde8676a15"
+    },
+    {
+      "id": "28312f1a945b9efeb0d189187991927f",
+      "name": "constant",
+      "position": {
+        "x": 364,
+        "y": 465
+      },
+      "parentId": "adf43973687563a949f439dde8676a15"
+    },
+    {
+      "id": "aee5c68329d295a3c72df11323952be5",
+      "name": "reverb",
+      "position": {
+        "x": 1420,
+        "y": 402
+      }
+    },
+    {
+      "id": "bd6ae4116faed3590fbe01a2c7b18b6a",
+      "name": "euclid",
+      "position": {
+        "x": 721,
+        "y": 113
+      }
+    },
+    {
+      "id": "5dd1a50f5dbd9479bbe6f2dd06273eb3",
+      "name": "oscillator",
+      "position": {
+        "x": 989.5,
+        "y": 252.25
+      },
+      "parentId": "8e41378bc1e48999a969d079aa69d105"
+    },
+    {
+      "id": "1885cd607a80f7036b02c28cedc0b6e4",
+      "name": "filter",
+      "position": {
+        "x": 1222.5,
+        "y": 256.25
+      },
+      "parentId": "8e41378bc1e48999a969d079aa69d105"
+    },
+    {
+      "id": "f9ad12eeca37487538550196f84ec530",
+      "name": "quantizer",
+      "position": {
+        "x": 738.5,
+        "y": 234.25
+      },
+      "parentId": "8e41378bc1e48999a969d079aa69d105"
+    },
+    {
+      "id": "99a42ed5ae54227cc292246445db5cbc",
+      "name": "gain",
+      "position": {
+        "x": 733.5,
+        "y": 488.25
+      },
+      "parentId": "8e41378bc1e48999a969d079aa69d105"
+    },
+    {
+      "id": "5bc1a73d45dbaeac88d2ae27fb223afb",
+      "name": "constant",
+      "position": {
+        "x": 519.5,
+        "y": 233.25
+      },
+      "parentId": "8e41378bc1e48999a969d079aa69d105"
+    },
+    {
+      "id": "fec42ed08f8616ceca14dac876924b19",
+      "name": "adsr",
+      "position": {
+        "x": 737.5,
+        "y": 365.25
+      },
+      "parentId": "8e41378bc1e48999a969d079aa69d105"
+    },
+    {
+      "id": "8e41378bc1e48999a969d079aa69d105",
+      "name": "group",
+      "group": true,
+      "position": {
+        "x": 1057.1666666666667,
+        "y": 123.33333333333333
+      },
+      "label": "bass"
+    },
+    {
+      "id": "a23e2af40e11b6abc5c6f79635c02447",
+      "name": "inlet",
+      "position": {
+        "x": 227.5,
+        "y": 481.25
+      },
+      "parentId": "8e41378bc1e48999a969d079aa69d105",
+      "label": "accent"
+    },
+    {
+      "id": "4417b98e884b402ca74bb111894900ae",
+      "name": "outlet",
+      "position": {
+        "x": 1502.5,
+        "y": 233.25
+      },
+      "parentId": "8e41378bc1e48999a969d079aa69d105"
+    },
+    {
+      "id": "143dc8bd8af774ad631bbcc6c7f42cb3",
+      "name": "inlet",
+      "position": {
+        "x": 239.5,
+        "y": 353.25
+      },
+      "parentId": "8e41378bc1e48999a969d079aa69d105"
+    },
+    {
+      "id": "b46f6362b9c09a0d459175f019b48388",
+      "name": "adsr",
+      "position": {
+        "x": 729,
+        "y": 610.75
+      },
+      "parentId": "8e41378bc1e48999a969d079aa69d105"
+    },
+    {
+      "id": "3217d4f8a43ae1b924d58bc3d9c0f511",
+      "name": "gain",
+      "position": {
+        "x": 984,
+        "y": 589.75
+      },
+      "parentId": "8e41378bc1e48999a969d079aa69d105"
+    },
+    {
+      "id": "a2fbda8434ab55501d0de8ae1167dd5f",
+      "name": "gain",
+      "position": {
+        "x": 1213,
+        "y": 591.75
+      },
+      "parentId": "8e41378bc1e48999a969d079aa69d105"
+    },
+    {
+      "id": "a40741cb9c5fcd18f3a6fb184232b68b",
+      "name": "oscillator",
+      "position": {
+        "x": 990,
+        "y": 363
+      },
+      "parentId": "8e41378bc1e48999a969d079aa69d105"
+    }
+  ],
+  "params": [
+    {
+      "id": "92a4e2a2d22fe22ad6ee64d81fae7c5f",
+      "parentId": "a8cc1968247cc43f303008e83bfa2ccb",
+      "name": "bpm",
+      "unit": "bpm",
+      "dataType": "number",
+      "type": "input",
+      "written": "80",
+      "value": 80
+    },
+    {
+      "id": "eb5d39496e73643aaa79abe84ae2f1ef",
+      "parentId": "a8cc1968247cc43f303008e83bfa2ccb",
+      "name": "pulseWidth",
+      "dataType": "number",
+      "type": "input",
+      "min": 0,
+      "max": 1,
+      "value": 0.5
+    },
+    {
+      "id": "71f3c43700853bbd52d4cebea2367039",
+      "parentId": "a8cc1968247cc43f303008e83bfa2ccb",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "234e6182d1bf95cb5d17eb60b57fa1c7",
+      "parentId": "b62b2e730ac14c82cc9e517f158278be",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "7cf2c59d1e1147f8f50bc9a253faacf8",
+      "parentId": "b62b2e730ac14c82cc9e517f158278be",
+      "name": "reset",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "5d26efc3cc086f21d3ead3b5ab6d4f3f",
+      "parentId": "b62b2e730ac14c82cc9e517f158278be",
+      "name": "division",
+      "type": "input",
+      "dataType": "number",
+      "min": 1,
+      "max": 64,
+      "written": "4",
+      "value": 4
+    },
+    {
+      "id": "970faa6c1dc76f9253760113f96fca38",
+      "parentId": "b62b2e730ac14c82cc9e517f158278be",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "a6b80a2aa4e08736acab508aec055b8b",
+      "parentId": "f1c5ae209367b472d733e108e1ebd5de",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "4f53d4f119e65dd49d1d9256f3ad126a",
+      "parentId": "f1c5ae209367b472d733e108e1ebd5de",
+      "name": "reset",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "5bbb6828a60d93397be0708999441340",
+      "parentId": "f1c5ae209367b472d733e108e1ebd5de",
+      "name": "multiply",
+      "type": "input",
+      "dataType": "number",
+      "min": 1,
+      "max": 32,
+      "written": "4",
+      "value": 4
+    },
+    {
+      "id": "d1422c33a96ac154ebc4828a91b42e1b",
+      "parentId": "f1c5ae209367b472d733e108e1ebd5de",
+      "name": "pulseWidth",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 1,
+      "value": 0.5
+    },
+    {
+      "id": "83d38060899f797e0618811b0601df61",
+      "parentId": "f1c5ae209367b472d733e108e1ebd5de",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "75c0618d6aba2caae76e8edae045fb0b",
+      "parentId": "227252ee81a354622afa4a9a35d8ddfa",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "a403e6bcca25c74ad2fe2f9d9c9304fc",
+      "parentId": "227252ee81a354622afa4a9a35d8ddfa",
+      "name": "reset",
+      "type": "input",
+      "dataType": "number",
+      "min": -1,
+      "max": 65535,
+      "written": "14",
+      "value": 14
+    },
+    {
+      "id": "c06eb00ee1e542e8cb0acce7e0279e80",
+      "parentId": "227252ee81a354622afa4a9a35d8ddfa",
+      "name": "mutate",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 1,
+      "written": ".1",
+      "value": 0.1
+    },
+    {
+      "id": "b397dcb615a25fe1c09e3a8a55c6b69c",
+      "parentId": "227252ee81a354622afa4a9a35d8ddfa",
+      "name": "length",
+      "type": "input",
+      "dataType": "number",
+      "min": 1,
+      "max": 16,
+      "written": "32",
+      "value": 32
+    },
+    {
+      "id": "867f032384c129af327e8c6c3f6865f9",
+      "parentId": "227252ee81a354622afa4a9a35d8ddfa",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "e8a3027fb71e29c8c48f3abefd06a5cc",
+      "parentId": "227252ee81a354622afa4a9a35d8ddfa",
+      "name": "int",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "5ad8c7361394eebe6d11ec1cc93bd3e5",
+      "parentId": "227252ee81a354622afa4a9a35d8ddfa",
+      "name": "bit",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "61eb112e5ef6ecfd2ef8c5fafcd7a9bb",
+      "parentId": "227252ee81a354622afa4a9a35d8ddfa",
+      "name": "gate",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "ed3c6921264b1e8ce2f4954da1e9378c",
+      "parentId": "a699c445035a560e8c605e933f8d2a02",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "87408bc061d69a5940744e587e630a74",
+      "parentId": "7e681c5a6117ecf1ed3ca26d4e38cd4d",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "e06f4d99ab0ed38cbf71f5186687661b",
+      "parentId": "7e681c5a6117ecf1ed3ca26d4e38cd4d",
+      "name": "shape",
+      "options": [
+        {
+          "label": "Lowpass",
+          "value": "lowpass"
+        },
+        {
+          "label": "Highpass",
+          "value": "highpass"
+        },
+        {
+          "label": "Bandpass",
+          "value": "bandpass"
+        },
+        {
+          "label": "Lowshelf",
+          "value": "lowshelf"
+        },
+        {
+          "label": "Highshelf",
+          "value": "highshelf"
+        },
+        {
+          "label": "Peaking",
+          "value": "peaking"
+        },
+        {
+          "label": "Notch",
+          "value": "notch"
+        },
+        {
+          "label": "Allpass",
+          "value": "allpass"
+        }
+      ],
+      "dataType": "string",
+      "type": "input",
+      "value": "bandpass"
+    },
+    {
+      "id": "a9e5b60e79b14e6170159543761757ba",
+      "parentId": "7e681c5a6117ecf1ed3ca26d4e38cd4d",
+      "name": "frequency",
+      "unit": "hz",
+      "dataType": "number",
+      "type": "input",
+      "written": "10000",
+      "value": 10000
+    },
+    {
+      "id": "3d45fa32b9fc2ae95b1459a50bb84536",
+      "parentId": "7e681c5a6117ecf1ed3ca26d4e38cd4d",
+      "name": "detune",
+      "dataType": "number",
+      "type": "input",
+      "value": 0
+    },
+    {
+      "id": "1c07aaeb1405a88234111044cdc6b830",
+      "parentId": "7e681c5a6117ecf1ed3ca26d4e38cd4d",
+      "name": "q",
+      "dataType": "number",
+      "type": "input",
+      "min": 1,
+      "value": 1
+    },
+    {
+      "id": "d4eb88773c0913526a1a692905c9f92d",
+      "parentId": "7e681c5a6117ecf1ed3ca26d4e38cd4d",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "value": 0
+    },
+    {
+      "id": "ad682922db5df13ce43b8a23f1a621b9",
+      "parentId": "7e681c5a6117ecf1ed3ca26d4e38cd4d",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "e92b435582e73edb7e322f088987ee4f",
+      "parentId": "673ae4fa6002a32cc42333fe8c16dd6e",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "c4c4e07211f0dd31783f5c600677df9f",
+      "parentId": "673ae4fa6002a32cc42333fe8c16dd6e",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "3a7034da168fda263eadd756d11f0e06",
+      "parentId": "673ae4fa6002a32cc42333fe8c16dd6e",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "1a5edadae752420a4e94f342ef9ec099",
+      "parentId": "b0e9b4ad708abdfff03ba8bd2e6639e8",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "192e5528d767ce2d9dbd0718b25682b1",
+      "parentId": "b0e9b4ad708abdfff03ba8bd2e6639e8",
+      "name": "attack",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "value": 0.01
+    },
+    {
+      "id": "1c44850fbaa3bc2da71c6df884701ab9",
+      "parentId": "b0e9b4ad708abdfff03ba8bd2e6639e8",
+      "name": "decay",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "value": 0.1
+    },
+    {
+      "id": "050bdff83867759486d3f53d610569b6",
+      "parentId": "b0e9b4ad708abdfff03ba8bd2e6639e8",
+      "name": "sustain",
+      "type": "input",
+      "dataType": "number",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "e67580af76ad609822b1d5f0e6ec3d61",
+      "parentId": "b0e9b4ad708abdfff03ba8bd2e6639e8",
+      "name": "release",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "value": 0.3
+    },
+    {
+      "id": "6981c1ab867995823d8020f614603271",
+      "parentId": "b0e9b4ad708abdfff03ba8bd2e6639e8",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "9e7979494d8bfa7fb7b1c0551656e091",
+      "parentId": "88254452ee3eec70dc009d554c77d257",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "cb8f17b60d658f1502d3dff813456f6c",
+      "parentId": "88254452ee3eec70dc009d554c77d257",
+      "name": "reset",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "c18df6b8be8f7a6cfe931016c85029a1",
+      "parentId": "88254452ee3eec70dc009d554c77d257",
+      "name": "steps",
+      "type": "input",
+      "dataType": "number",
+      "min": 1,
+      "max": 32,
+      "written": "16",
+      "value": 16
+    },
+    {
+      "id": "022e988de14040841d2bee16bdb137e0",
+      "parentId": "88254452ee3eec70dc009d554c77d257",
+      "name": "density",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 32,
+      "written": "8",
+      "value": 8
+    },
+    {
+      "id": "6450e9eefccd3b907ea3b25b11efebb4",
+      "parentId": "88254452ee3eec70dc009d554c77d257",
+      "name": "accents",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 32,
+      "written": "2",
+      "value": 2
+    },
+    {
+      "id": "3ff3ba262121101c3f008eb794ec02f5",
+      "parentId": "88254452ee3eec70dc009d554c77d257",
+      "name": "rotation",
+      "type": "input",
+      "dataType": "number",
+      "min": -31,
+      "max": 31,
+      "value": 0
+    },
+    {
+      "id": "55400ec75622d089880acc48e0e5aaee",
+      "parentId": "88254452ee3eec70dc009d554c77d257",
+      "name": "repeats",
+      "type": "input",
+      "dataType": "number",
+      "min": 1,
+      "max": 32,
+      "value": 1
+    },
+    {
+      "id": "d922b4c2dbaedb246e8775c2e4e9f72f",
+      "parentId": "88254452ee3eec70dc009d554c77d257",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "87712fb7ab24d3c954c4217a84da38fb",
+      "parentId": "88254452ee3eec70dc009d554c77d257",
+      "name": "accent",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "14f9d70066374a31bcb5e694585f9ab0",
+      "parentId": "88254452ee3eec70dc009d554c77d257",
+      "name": "inverted",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "8defd2f2c751c111e78cb312a6b3b986",
+      "parentId": "88254452ee3eec70dc009d554c77d257",
+      "name": "cycle",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "6fd2f9111cf708ad9533c4828d82e339",
+      "parentId": "d1ec3ec56da66a76219ef83b7976210d",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "f1fdabd348d37991f520335be003dd5e",
+      "parentId": "d1ec3ec56da66a76219ef83b7976210d",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "0.4",
+      "value": 0.4
+    },
+    {
+      "id": "abf52183f64ad28e2f40d1fa3c6df9f7",
+      "parentId": "d1ec3ec56da66a76219ef83b7976210d",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "0c062d561cfd69a2542d0af5d97aa984",
+      "parentId": "8e9e7d4dbd4c4546f3e11aad77dc5591",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "2f538e8ab1440c34b9e266c2d6a58c12",
+      "parentId": "8e9e7d4dbd4c4546f3e11aad77dc5591",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": ".1",
+      "value": 0.1
+    },
+    {
+      "id": "ee6d84a8f68c6d904b97849ecca00516",
+      "parentId": "8e9e7d4dbd4c4546f3e11aad77dc5591",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "5b26c07d9075bc4480d4635d493d9f58",
+      "parentId": "85233ba97ac5c933c891687d0843243d",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "90e6273dca5029c0446f42c561d46e91",
+      "parentId": "c26ec50b9dbaf957099d4606c5599037",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "829bc58eec2fb257a205c00d0d3cfe80",
+      "parentId": "c26ec50b9dbaf957099d4606c5599037",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "8f02a87525a403111957d925239b4524",
+      "parentId": "f29bbdfda2bb5f54788c2b395a901ede",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "5d1b766e1e9188561bf33788352b3e8c",
+      "parentId": "f29bbdfda2bb5f54788c2b395a901ede",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "41c2ca813cf7b382af51085064c069a6",
+      "parentId": "c619b448142e792c975fd86e462ad489",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "420ee325d42b945290cbc3aad98b8d9f",
+      "parentId": "c619b448142e792c975fd86e462ad489",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "aa9f9bcbfb3030fe06f5fb0884bcfbfa",
+      "parentId": "10b7170bf2c886ba270ba660365136f3",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "7b344bc02b2d05666db63c21b207f085",
+      "parentId": "10b7170bf2c886ba270ba660365136f3",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "5564d1ded4794cd1d5750aec2cdda262",
+      "parentId": "2452eec10d7b1fac37e75c8fb647ee2a",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "79fd32cf03ab3a3c9773bc9ac45a3be7",
+      "parentId": "2452eec10d7b1fac37e75c8fb647ee2a",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "10",
+      "value": 10
+    },
+    {
+      "id": "919f8ef6c87d623dad0c47a6cbaf1c88",
+      "parentId": "2452eec10d7b1fac37e75c8fb647ee2a",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "02ef296f43fe5db6b3222b5e6b291153",
+      "parentId": "f857a108ec8dfe8ad57b2bf6b24f9b55",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "ded287c0d989779c9c7ec4d7d0694369",
+      "parentId": "f857a108ec8dfe8ad57b2bf6b24f9b55",
+      "name": "offset",
+      "unit": "midi",
+      "type": "input",
+      "dataType": "number",
+      "written": "C3",
+      "value": 48
+    },
+    {
+      "id": "837c9690120394acdc3d9e5d74cb333e",
+      "parentId": "f857a108ec8dfe8ad57b2bf6b24f9b55",
+      "name": "scale",
+      "type": "param",
+      "dataType": "string",
+      "options": [
+        {
+          "label": "Major",
+          "value": "major"
+        },
+        {
+          "label": "Minor harmonic",
+          "value": "minor harmonic"
+        },
+        {
+          "label": "Pentatonic",
+          "value": "pentatonic"
+        },
+        {
+          "label": "Chromatic",
+          "value": "chromatic"
+        },
+        {
+          "label": "Whole-half diminished",
+          "value": "whole-half"
+        }
+      ],
+      "value": "major"
+    },
+    {
+      "id": "206409e3548bb262c2a134f7d63e5cdc",
+      "parentId": "f857a108ec8dfe8ad57b2bf6b24f9b55",
+      "name": "skip",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "value": 0
+    },
+    {
+      "id": "921dacabd4dd2e764530d187eee78741",
+      "parentId": "f857a108ec8dfe8ad57b2bf6b24f9b55",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "b75d0829d23e2ea7f200c70973297e80",
+      "parentId": "f857a108ec8dfe8ad57b2bf6b24f9b55",
+      "name": "note",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "75d86e057bda454b76dc90bc4157861d",
+      "parentId": "a4545d2826e1214151cfb5d44f13901c",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "12a4e257b25c1461a75fd16f5a46237d",
+      "parentId": "a4545d2826e1214151cfb5d44f13901c",
+      "name": "offset",
+      "unit": "midi",
+      "type": "input",
+      "dataType": "number",
+      "value": 60
+    },
+    {
+      "id": "d5db8df56ada5a2d6f552f2d510d9ab6",
+      "parentId": "a4545d2826e1214151cfb5d44f13901c",
+      "name": "scale",
+      "type": "param",
+      "dataType": "string",
+      "options": [
+        {
+          "label": "Major",
+          "value": "major"
+        },
+        {
+          "label": "Minor harmonic",
+          "value": "minor harmonic"
+        },
+        {
+          "label": "Pentatonic",
+          "value": "pentatonic"
+        },
+        {
+          "label": "Chromatic",
+          "value": "chromatic"
+        },
+        {
+          "label": "Whole-half diminished",
+          "value": "whole-half"
+        }
+      ],
+      "value": "major"
+    },
+    {
+      "id": "342e636d86a66ac9eb27e60b10dd354e",
+      "parentId": "a4545d2826e1214151cfb5d44f13901c",
+      "name": "skip",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "value": 0
+    },
+    {
+      "id": "5915840212d68f6100129634f5c81c31",
+      "parentId": "a4545d2826e1214151cfb5d44f13901c",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "949ac54817fa99df58c6973078766b0e",
+      "parentId": "a4545d2826e1214151cfb5d44f13901c",
+      "name": "note",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "5bafdd5791d402b1ef85d44892bc89bc",
+      "parentId": "bc06c77d56fe824bae710040ac2e7d79",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "39ccc35311d75df9b5fa545ab6b55d90",
+      "parentId": "bc06c77d56fe824bae710040ac2e7d79",
+      "name": "offset",
+      "unit": "midi",
+      "type": "input",
+      "dataType": "number",
+      "written": "C5",
+      "value": 72
+    },
+    {
+      "id": "0dd6773cc18a7ce8bd8a69a25611c3eb",
+      "parentId": "bc06c77d56fe824bae710040ac2e7d79",
+      "name": "scale",
+      "type": "param",
+      "dataType": "string",
+      "options": [
+        {
+          "label": "Major",
+          "value": "major"
+        },
+        {
+          "label": "Minor harmonic",
+          "value": "minor harmonic"
+        },
+        {
+          "label": "Pentatonic",
+          "value": "pentatonic"
+        },
+        {
+          "label": "Chromatic",
+          "value": "chromatic"
+        },
+        {
+          "label": "Whole-half diminished",
+          "value": "whole-half"
+        }
+      ],
+      "value": "major"
+    },
+    {
+      "id": "9f770619b6c6be084dc93da5e1e77cb7",
+      "parentId": "bc06c77d56fe824bae710040ac2e7d79",
+      "name": "skip",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "value": 0
+    },
+    {
+      "id": "b59b50e8423b4bfba3cba25de33f176d",
+      "parentId": "bc06c77d56fe824bae710040ac2e7d79",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "29edbf3bef7aa8f7d5e023780d60a700",
+      "parentId": "bc06c77d56fe824bae710040ac2e7d79",
+      "name": "note",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "9d52e313580731a1160135ac094eeecd",
+      "parentId": "ceb58b0a13db010a2fcb66a0c528201c",
+      "name": "shape",
+      "dataType": "string",
+      "type": "input",
+      "options": [
+        {
+          "label": "Sine",
+          "value": "sine"
+        },
+        {
+          "label": "Triangle",
+          "value": "triangle"
+        },
+        {
+          "label": "Square",
+          "value": "square"
+        },
+        {
+          "label": "Sawtooth",
+          "value": "sawtooth"
+        }
+      ],
+      "value": "square"
+    },
+    {
+      "id": "8489f4d825abdc3475f973e027051858",
+      "parentId": "ceb58b0a13db010a2fcb66a0c528201c",
+      "name": "frequency",
+      "unit": "hz",
+      "dataType": "number",
+      "type": "input",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "5241fe5ab6c96bea16ff53f39703701e",
+      "parentId": "ceb58b0a13db010a2fcb66a0c528201c",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "1",
+      "value": 1
+    },
+    {
+      "id": "d0bcc12795fb48b265480be85140fe18",
+      "parentId": "ceb58b0a13db010a2fcb66a0c528201c",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "20a09a530589fc9a36708450158c70b1",
+      "parentId": "0a00b416a915aab6e0540ba3352f9e2c",
+      "name": "shape",
+      "dataType": "string",
+      "type": "input",
+      "options": [
+        {
+          "label": "Sine",
+          "value": "sine"
+        },
+        {
+          "label": "Triangle",
+          "value": "triangle"
+        },
+        {
+          "label": "Square",
+          "value": "square"
+        },
+        {
+          "label": "Sawtooth",
+          "value": "sawtooth"
+        }
+      ],
+      "value": "square"
+    },
+    {
+      "id": "6d20ba98dba7793c1d313a985c64d599",
+      "parentId": "0a00b416a915aab6e0540ba3352f9e2c",
+      "name": "frequency",
+      "unit": "hz",
+      "dataType": "number",
+      "type": "input",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "908fb76b53af068d6cf565cbc28551b9",
+      "parentId": "0a00b416a915aab6e0540ba3352f9e2c",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "1",
+      "value": 1
+    },
+    {
+      "id": "44ed651fafd8d1d3631b36b36e7ea7ca",
+      "parentId": "0a00b416a915aab6e0540ba3352f9e2c",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "fd42363b7f78f9fede64a1a82cebca1e",
+      "parentId": "e7947b877aed1821400c76face6b4ca3",
+      "name": "shape",
+      "dataType": "string",
+      "type": "input",
+      "options": [
+        {
+          "label": "Sine",
+          "value": "sine"
+        },
+        {
+          "label": "Triangle",
+          "value": "triangle"
+        },
+        {
+          "label": "Square",
+          "value": "square"
+        },
+        {
+          "label": "Sawtooth",
+          "value": "sawtooth"
+        }
+      ],
+      "value": "square"
+    },
+    {
+      "id": "994cc1f5007d98fba17ae84dbffe0712",
+      "parentId": "e7947b877aed1821400c76face6b4ca3",
+      "name": "frequency",
+      "unit": "hz",
+      "dataType": "number",
+      "type": "input",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "072fed6b59bb2102caa4f8b3a3bed503",
+      "parentId": "e7947b877aed1821400c76face6b4ca3",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "1",
+      "value": 1
+    },
+    {
+      "id": "aac2747aa8ac8c066f8a928723256e0e",
+      "parentId": "e7947b877aed1821400c76face6b4ca3",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "a0eaa4804fbeaed19928fbe09593e59b",
+      "parentId": "bebf0b0912ea4db03483e3bb6617b7cb",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "d2f38ea8971901856d3866049732a07a",
+      "parentId": "bebf0b0912ea4db03483e3bb6617b7cb",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "99d7f4c92994b02ec9fa8484e3ae3b2b",
+      "parentId": "bd5076187281de35528e871d76a93230",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "08fcb1b1d7d400258d661491bbd80cb1",
+      "parentId": "bd5076187281de35528e871d76a93230",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "bb3c658b6179c988e3db01f99348554a",
+      "parentId": "d13ba4b2551e905e0c1eec3ee563a61f",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "901ec42e7b09329bc657793db4f3c3ea",
+      "parentId": "d13ba4b2551e905e0c1eec3ee563a61f",
+      "name": "attack",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "value": 0.01
+    },
+    {
+      "id": "27dd39a6deee04f28cee5c9215f4d310",
+      "parentId": "d13ba4b2551e905e0c1eec3ee563a61f",
+      "name": "decay",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "value": 0.1
+    },
+    {
+      "id": "62422e6ddceb9dade94ab4553133bf79",
+      "parentId": "d13ba4b2551e905e0c1eec3ee563a61f",
+      "name": "sustain",
+      "type": "input",
+      "dataType": "number",
+      "value": 0.7
+    },
+    {
+      "id": "8264cb73cd41832fe8957ef913ea1bc1",
+      "parentId": "d13ba4b2551e905e0c1eec3ee563a61f",
+      "name": "release",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "value": 0.3
+    },
+    {
+      "id": "c5fb034ee00d4548da478cc6591a076b",
+      "parentId": "d13ba4b2551e905e0c1eec3ee563a61f",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "5de748e9973e6e59fdaa4a1039e55de9",
+      "parentId": "d628a47b78aea4bb35c0cab3c6897e76",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "82b13ddde576471a354ac5ed6d79a481",
+      "parentId": "d628a47b78aea4bb35c0cab3c6897e76",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "626dadb21e5687c5d6eee66528ac3df9",
+      "parentId": "d628a47b78aea4bb35c0cab3c6897e76",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "c02c2d60d971eb049f4d9d92819c7c4d",
+      "parentId": "3f30991e2dbac745d8e046d24d77c91a",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "27d7ed52719300f83dc589a953c539fd",
+      "parentId": "3f30991e2dbac745d8e046d24d77c91a",
+      "name": "shape",
+      "options": [
+        {
+          "label": "Lowpass",
+          "value": "lowpass"
+        },
+        {
+          "label": "Highpass",
+          "value": "highpass"
+        },
+        {
+          "label": "Bandpass",
+          "value": "bandpass"
+        },
+        {
+          "label": "Lowshelf",
+          "value": "lowshelf"
+        },
+        {
+          "label": "Highshelf",
+          "value": "highshelf"
+        },
+        {
+          "label": "Peaking",
+          "value": "peaking"
+        },
+        {
+          "label": "Notch",
+          "value": "notch"
+        },
+        {
+          "label": "Allpass",
+          "value": "allpass"
+        }
+      ],
+      "dataType": "string",
+      "type": "input",
+      "value": "lowpass"
+    },
+    {
+      "id": "27679ce4cd79f9d31490f8b917ddfadd",
+      "parentId": "3f30991e2dbac745d8e046d24d77c91a",
+      "name": "frequency",
+      "unit": "hz",
+      "dataType": "number",
+      "type": "input",
+      "written": "1000",
+      "value": 1000
+    },
+    {
+      "id": "e1b8aac79ceb259c02ce2a309ef09033",
+      "parentId": "3f30991e2dbac745d8e046d24d77c91a",
+      "name": "detune",
+      "dataType": "number",
+      "type": "input",
+      "value": 0
+    },
+    {
+      "id": "69b4d76ba27467bb4c268906123f0a8b",
+      "parentId": "3f30991e2dbac745d8e046d24d77c91a",
+      "name": "q",
+      "dataType": "number",
+      "type": "input",
+      "min": 1,
+      "value": 1
+    },
+    {
+      "id": "699ad1bc5004fd38fc2185d8b89fea17",
+      "parentId": "3f30991e2dbac745d8e046d24d77c91a",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "value": 0
+    },
+    {
+      "id": "76a62aa0a06feacb660c12b2d8435465",
+      "parentId": "3f30991e2dbac745d8e046d24d77c91a",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "41fc5f8d46bf6f20020f5ce4e55e3e3f",
+      "parentId": "6447f08fe54dd4982a1897dc3d77e3b4",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "aaaee945b0f34016a23f3d9ee5189887",
+      "parentId": "6447f08fe54dd4982a1897dc3d77e3b4",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "0.3",
+      "value": 0.3
+    },
+    {
+      "id": "7185ddaca3337f53114177dc76e0afae",
+      "parentId": "6447f08fe54dd4982a1897dc3d77e3b4",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "58891f3e66073a88f9a2cf2a372287ba",
+      "parentId": "02368e12f88e56cdf77584debf66e41e",
+      "name": "value",
+      "dataType": "number",
+      "type": "param",
+      "written": "4",
+      "value": 4
+    },
+    {
+      "id": "a7707f330218aaaa5d13567fa8e7f722",
+      "parentId": "02368e12f88e56cdf77584debf66e41e",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "7702665a38c0dfd78ba00cd0fd7b71a2",
+      "parentId": "1349ee07b4677f0b931dd0098ca9cc22",
+      "name": "shape",
+      "dataType": "string",
+      "type": "input",
+      "options": [
+        {
+          "label": "Sine",
+          "value": "sine"
+        },
+        {
+          "label": "Triangle",
+          "value": "triangle"
+        },
+        {
+          "label": "Square",
+          "value": "square"
+        },
+        {
+          "label": "Sawtooth",
+          "value": "sawtooth"
+        }
+      ],
+      "value": "triangle"
+    },
+    {
+      "id": "268d40c3a0a2e4e74395ecf67c3eb437",
+      "parentId": "1349ee07b4677f0b931dd0098ca9cc22",
+      "name": "frequency",
+      "unit": "hz",
+      "dataType": "number",
+      "type": "input",
+      "written": "0.03",
+      "value": 0.03
+    },
+    {
+      "id": "7ddfac2ca4bd778ea5b6b3caaeadc1ed",
+      "parentId": "1349ee07b4677f0b931dd0098ca9cc22",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "300",
+      "value": 300
+    },
+    {
+      "id": "7d95b954bcb3a7186c60c12de93bb8db",
+      "parentId": "1349ee07b4677f0b931dd0098ca9cc22",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "2730b4005732094206a3917b014e093c",
+      "parentId": "28312f1a945b9efeb0d189187991927f",
+      "name": "value",
+      "dataType": "number",
+      "type": "param",
+      "written": "7",
+      "value": 7
+    },
+    {
+      "id": "919205b39a4ebf821ff37e5c611c9d22",
+      "parentId": "28312f1a945b9efeb0d189187991927f",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "2a11c1a4da0ba4cd85201392a1183c21",
+      "parentId": "aee5c68329d295a3c72df11323952be5",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "337c9e8e6e6e48ea397b4aa80ae89979",
+      "parentId": "aee5c68329d295a3c72df11323952be5",
+      "name": "size",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 1,
+      "value": 0.5
+    },
+    {
+      "id": "7a0de928fe0729c736d002f01cc0436c",
+      "parentId": "aee5c68329d295a3c72df11323952be5",
+      "name": "damping",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 1,
+      "value": 0.5
+    },
+    {
+      "id": "de6be7d88b22f129b0d923a658695f5b",
+      "parentId": "aee5c68329d295a3c72df11323952be5",
+      "name": "width",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 1,
+      "value": 1
+    },
+    {
+      "id": "c05da9dbd3f0e80fe57f8f673fadd51e",
+      "parentId": "aee5c68329d295a3c72df11323952be5",
+      "name": "mix",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 1,
+      "value": 0.3
+    },
+    {
+      "id": "d33e898691eb0466abf8cb5d78158893",
+      "parentId": "aee5c68329d295a3c72df11323952be5",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "ec172f39efd848fb7b1d41bb2a4c9c62",
+      "parentId": "bd6ae4116faed3590fbe01a2c7b18b6a",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "b2ab137d7c3fdfc8fc229de23b3ce600",
+      "parentId": "bd6ae4116faed3590fbe01a2c7b18b6a",
+      "name": "reset",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "2cccd1d864206ed1f6f93164d9e5c1b0",
+      "parentId": "bd6ae4116faed3590fbe01a2c7b18b6a",
+      "name": "steps",
+      "type": "input",
+      "dataType": "number",
+      "min": 1,
+      "max": 32,
+      "value": 8
+    },
+    {
+      "id": "aa0c8552d45819585008a99ea196fe1d",
+      "parentId": "bd6ae4116faed3590fbe01a2c7b18b6a",
+      "name": "density",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 32,
+      "written": "5",
+      "value": 5
+    },
+    {
+      "id": "7a249328c06099ff9f34d6e8b1af74aa",
+      "parentId": "bd6ae4116faed3590fbe01a2c7b18b6a",
+      "name": "accents",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "max": 32,
+      "written": "3",
+      "value": 3
+    },
+    {
+      "id": "854f6da4496d26f608ee69065576f98d",
+      "parentId": "bd6ae4116faed3590fbe01a2c7b18b6a",
+      "name": "rotation",
+      "type": "input",
+      "dataType": "number",
+      "min": -31,
+      "max": 31,
+      "value": 0
+    },
+    {
+      "id": "c38a7591c1e0f8aaac0c388c7c232a3a",
+      "parentId": "bd6ae4116faed3590fbe01a2c7b18b6a",
+      "name": "repeats",
+      "type": "input",
+      "dataType": "number",
+      "min": 1,
+      "max": 32,
+      "value": 1
+    },
+    {
+      "id": "95f39ffa5ac1a71b1c730ca2ecf6f37b",
+      "parentId": "bd6ae4116faed3590fbe01a2c7b18b6a",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "235810a0562a58a89046f62bda8575c4",
+      "parentId": "bd6ae4116faed3590fbe01a2c7b18b6a",
+      "name": "accent",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "3498bb87c42419002eda763d149fa006",
+      "parentId": "bd6ae4116faed3590fbe01a2c7b18b6a",
+      "name": "inverted",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "82d7200a20645856f478f46c2f365626",
+      "parentId": "bd6ae4116faed3590fbe01a2c7b18b6a",
+      "name": "cycle",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "9d4ac2f75f9c2ec0a4f854f7b4114012",
+      "parentId": "5dd1a50f5dbd9479bbe6f2dd06273eb3",
+      "name": "shape",
+      "dataType": "string",
+      "type": "input",
+      "options": [
+        {
+          "label": "Sine",
+          "value": "sine"
+        },
+        {
+          "label": "Triangle",
+          "value": "triangle"
+        },
+        {
+          "label": "Square",
+          "value": "square"
+        },
+        {
+          "label": "Sawtooth",
+          "value": "sawtooth"
+        }
+      ],
+      "value": "sawtooth"
+    },
+    {
+      "id": "7f307ae9f3e4746b8e9e86b94f9644ed",
+      "parentId": "5dd1a50f5dbd9479bbe6f2dd06273eb3",
+      "name": "frequency",
+      "unit": "hz",
+      "dataType": "number",
+      "type": "input",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "cd41ae22269357263221cd378bd3304c",
+      "parentId": "5dd1a50f5dbd9479bbe6f2dd06273eb3",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "232603230e1b35653e10419c1d1623f6",
+      "parentId": "5dd1a50f5dbd9479bbe6f2dd06273eb3",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "1917cc38440aa91bac4d8c9300e9b043",
+      "parentId": "1885cd607a80f7036b02c28cedc0b6e4",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "3a5e60cd1da9edc845b88d871917fbbc",
+      "parentId": "1885cd607a80f7036b02c28cedc0b6e4",
+      "name": "shape",
+      "options": [
+        {
+          "label": "Lowpass",
+          "value": "lowpass"
+        },
+        {
+          "label": "Highpass",
+          "value": "highpass"
+        },
+        {
+          "label": "Bandpass",
+          "value": "bandpass"
+        },
+        {
+          "label": "Lowshelf",
+          "value": "lowshelf"
+        },
+        {
+          "label": "Highshelf",
+          "value": "highshelf"
+        },
+        {
+          "label": "Peaking",
+          "value": "peaking"
+        },
+        {
+          "label": "Notch",
+          "value": "notch"
+        },
+        {
+          "label": "Allpass",
+          "value": "allpass"
+        }
+      ],
+      "dataType": "string",
+      "type": "input",
+      "value": "lowpass"
+    },
+    {
+      "id": "ab4e004812b1892db20ce854c725137a",
+      "parentId": "1885cd607a80f7036b02c28cedc0b6e4",
+      "name": "frequency",
+      "unit": "hz",
+      "dataType": "number",
+      "type": "input",
+      "written": "220",
+      "value": 220
+    },
+    {
+      "id": "0204a450b768a61eb7dcda36055c7457",
+      "parentId": "1885cd607a80f7036b02c28cedc0b6e4",
+      "name": "detune",
+      "dataType": "number",
+      "type": "input",
+      "value": 0
+    },
+    {
+      "id": "f93b5661f511d9c50076d3c582aa200c",
+      "parentId": "1885cd607a80f7036b02c28cedc0b6e4",
+      "name": "q",
+      "dataType": "number",
+      "type": "input",
+      "min": 1,
+      "value": 1
+    },
+    {
+      "id": "a3e88d089194ec96c12a37908673e3e1",
+      "parentId": "1885cd607a80f7036b02c28cedc0b6e4",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "value": 0
+    },
+    {
+      "id": "2ee343a2c5bcaad666d55571beb61269",
+      "parentId": "1885cd607a80f7036b02c28cedc0b6e4",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "51192f2f86c3c1dece7824d67cb486b2",
+      "parentId": "f9ad12eeca37487538550196f84ec530",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "bf3cca92b9c1bd2e14d9739791d11126",
+      "parentId": "f9ad12eeca37487538550196f84ec530",
+      "name": "offset",
+      "unit": "midi",
+      "type": "input",
+      "dataType": "number",
+      "written": "C2",
+      "value": 36
+    },
+    {
+      "id": "0746701c6520b686bf3f055c005e3153",
+      "parentId": "f9ad12eeca37487538550196f84ec530",
+      "name": "scale",
+      "type": "param",
+      "dataType": "string",
+      "options": [
+        {
+          "label": "Major",
+          "value": "major"
+        },
+        {
+          "label": "Minor harmonic",
+          "value": "minor harmonic"
+        },
+        {
+          "label": "Pentatonic",
+          "value": "pentatonic"
+        },
+        {
+          "label": "Chromatic",
+          "value": "chromatic"
+        },
+        {
+          "label": "Whole-half diminished",
+          "value": "whole-half"
+        }
+      ],
+      "value": "major"
+    },
+    {
+      "id": "721798ee3eb0821da6cebc1ad4a0b988",
+      "parentId": "f9ad12eeca37487538550196f84ec530",
+      "name": "skip",
+      "type": "input",
+      "dataType": "number",
+      "min": 0,
+      "value": 0
+    },
+    {
+      "id": "fda3c56c27d535b21e7d4ebc5e27f133",
+      "parentId": "f9ad12eeca37487538550196f84ec530",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "0f9c6ce4e9644f38dcaaa4c760283091",
+      "parentId": "f9ad12eeca37487538550196f84ec530",
+      "name": "note",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "df6266b86e12cdd053f96283cb5a4eec",
+      "parentId": "99a42ed5ae54227cc292246445db5cbc",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "bbe257574723d3e36aecd570e6bc9846",
+      "parentId": "99a42ed5ae54227cc292246445db5cbc",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "6",
+      "value": 6
+    },
+    {
+      "id": "8e4bc4b585cacb69cebfff83ea1a098f",
+      "parentId": "99a42ed5ae54227cc292246445db5cbc",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "b2f7750cb04db621e4e9288a266a80bd",
+      "parentId": "5bc1a73d45dbaeac88d2ae27fb223afb",
+      "name": "value",
+      "dataType": "number",
+      "type": "param",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "16a199d9be8faef50a4871ffe5d7ee97",
+      "parentId": "5bc1a73d45dbaeac88d2ae27fb223afb",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "c634e14d2568358f06ac4fbf43a8bcd3",
+      "parentId": "fec42ed08f8616ceca14dac876924b19",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "032e3bc8714d5bba343d2e8f0739de65",
+      "parentId": "fec42ed08f8616ceca14dac876924b19",
+      "name": "attack",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "value": 0.01
+    },
+    {
+      "id": "5b14fc42dd0675161514a533c4486bef",
+      "parentId": "fec42ed08f8616ceca14dac876924b19",
+      "name": "decay",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "500ms",
+      "value": 0.5
+    },
+    {
+      "id": "e00638008ae5871f240fb7bd1e869339",
+      "parentId": "fec42ed08f8616ceca14dac876924b19",
+      "name": "sustain",
+      "type": "input",
+      "dataType": "number",
+      "written": "80%",
+      "value": 0.8
+    },
+    {
+      "id": "a2cc3a4a64d919a988c7da6066a6eb71",
+      "parentId": "fec42ed08f8616ceca14dac876924b19",
+      "name": "release",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "2s",
+      "value": 2
+    },
+    {
+      "id": "9deadf36d7491981c8d15945a3af73cd",
+      "parentId": "fec42ed08f8616ceca14dac876924b19",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "3dc78e1691be7553d412d3b0868fc602",
+      "parentId": "a23e2af40e11b6abc5c6f79635c02447",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "8503c44241466af558754d5148686d07",
+      "parentId": "a23e2af40e11b6abc5c6f79635c02447",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "05a8365614277bb5f55f8ce2a7c6a3d2",
+      "parentId": "4417b98e884b402ca74bb111894900ae",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "733978647f9aa143083f24c990c07bd9",
+      "parentId": "4417b98e884b402ca74bb111894900ae",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "f7ae7ff434df86b37c9832148ff765ef",
+      "parentId": "143dc8bd8af774ad631bbcc6c7f42cb3",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "da3569418cd8167c4d256d34aaadd95c",
+      "parentId": "143dc8bd8af774ad631bbcc6c7f42cb3",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "9958b2314627abfa0027586173f5c59e",
+      "parentId": "b46f6362b9c09a0d459175f019b48388",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "2543074d789b817acded2c9c0bead43c",
+      "parentId": "b46f6362b9c09a0d459175f019b48388",
+      "name": "attack",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "100ms",
+      "value": 0.1
+    },
+    {
+      "id": "13c3796ba5200d15b423aa6995b2d996",
+      "parentId": "b46f6362b9c09a0d459175f019b48388",
+      "name": "decay",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "250ms",
+      "value": 0.25
+    },
+    {
+      "id": "77fe0e74336aae7bcad71612ed3e3a7a",
+      "parentId": "b46f6362b9c09a0d459175f019b48388",
+      "name": "sustain",
+      "type": "input",
+      "dataType": "number",
+      "written": ".5",
+      "value": 0.5
+    },
+    {
+      "id": "543c15bb8836acf544d84291c331313f",
+      "parentId": "b46f6362b9c09a0d459175f019b48388",
+      "name": "release",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "400ms",
+      "value": 0.4
+    },
+    {
+      "id": "62672f6043c1d0940f26a67c9c5b9944",
+      "parentId": "b46f6362b9c09a0d459175f019b48388",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "2b92131faca16952814e5c385696ee08",
+      "parentId": "3217d4f8a43ae1b924d58bc3d9c0f511",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "ea78f72c6b4be1aec0505ad36e74fa7a",
+      "parentId": "3217d4f8a43ae1b924d58bc3d9c0f511",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "b352195683f1ea410d34af752600d2a6",
+      "parentId": "3217d4f8a43ae1b924d58bc3d9c0f511",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "0d38f2ebc50a57ffa99bd8c00e48c72e",
+      "parentId": "a2fbda8434ab55501d0de8ae1167dd5f",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "ae2b8754ba5b7ead54eb9262cbfd942f",
+      "parentId": "a2fbda8434ab55501d0de8ae1167dd5f",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "10",
+      "value": 10
+    },
+    {
+      "id": "a1294c5b4b0a8c33765b2851be4bea3f",
+      "parentId": "a2fbda8434ab55501d0de8ae1167dd5f",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "18c8ca6b14cac0435cadd7d747316d23",
+      "parentId": "a40741cb9c5fcd18f3a6fb184232b68b",
+      "name": "shape",
+      "dataType": "string",
+      "type": "input",
+      "options": [
+        {
+          "label": "Sine",
+          "value": "sine"
+        },
+        {
+          "label": "Triangle",
+          "value": "triangle"
+        },
+        {
+          "label": "Square",
+          "value": "square"
+        },
+        {
+          "label": "Sawtooth",
+          "value": "sawtooth"
+        }
+      ],
+      "value": "sine"
+    },
+    {
+      "id": "5744c876ad6edbca7a42e9e9a89ac5d6",
+      "parentId": "a40741cb9c5fcd18f3a6fb184232b68b",
+      "name": "frequency",
+      "unit": "hz",
+      "dataType": "number",
+      "type": "input",
+      "written": "10",
+      "value": 10
+    },
+    {
+      "id": "fd83ccc154af10316476859db7c5011e",
+      "parentId": "a40741cb9c5fcd18f3a6fb184232b68b",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "415762280734c88e81cdee4771ded85a",
+      "parentId": "a40741cb9c5fcd18f3a6fb184232b68b",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    }
+  ],
+  "edges": [
+    {
+      "src": "71f3c43700853bbd52d4cebea2367039",
+      "dst": "234e6182d1bf95cb5d17eb60b57fa1c7"
+    },
+    {
+      "src": "71f3c43700853bbd52d4cebea2367039",
+      "dst": "a6b80a2aa4e08736acab508aec055b8b"
+    },
+    {
+      "src": "83d38060899f797e0618811b0601df61",
+      "dst": "75c0618d6aba2caae76e8edae045fb0b"
+    },
+    {
+      "src": "ed3c6921264b1e8ce2f4954da1e9378c",
+      "dst": "87408bc061d69a5940744e587e630a74"
+    },
+    {
+      "src": "ad682922db5df13ce43b8a23f1a621b9",
+      "dst": "e92b435582e73edb7e322f088987ee4f"
+    },
+    {
+      "src": "6981c1ab867995823d8020f614603271",
+      "dst": "c4c4e07211f0dd31783f5c600677df9f"
+    },
+    {
+      "src": "abf52183f64ad28e2f40d1fa3c6df9f7",
+      "dst": "050bdff83867759486d3f53d610569b6"
+    },
+    {
+      "src": "ee6d84a8f68c6d904b97849ecca00516",
+      "dst": "5b26c07d9075bc4480d4635d493d9f58"
+    },
+    {
+      "src": "d922b4c2dbaedb246e8775c2e4e9f72f",
+      "dst": "90e6273dca5029c0446f42c561d46e91"
+    },
+    {
+      "src": "829bc58eec2fb257a205c00d0d3cfe80",
+      "dst": "1a5edadae752420a4e94f342ef9ec099"
+    },
+    {
+      "src": "87712fb7ab24d3c954c4217a84da38fb",
+      "dst": "8f02a87525a403111957d925239b4524"
+    },
+    {
+      "src": "5d1b766e1e9188561bf33788352b3e8c",
+      "dst": "6fd2f9111cf708ad9533c4828d82e339"
+    },
+    {
+      "src": "3a7034da168fda263eadd756d11f0e06",
+      "dst": "41c2ca813cf7b382af51085064c069a6"
+    },
+    {
+      "src": "420ee325d42b945290cbc3aad98b8d9f",
+      "dst": "0c062d561cfd69a2542d0af5d97aa984"
+    },
+    {
+      "src": "7b344bc02b2d05666db63c21b207f085",
+      "dst": "5564d1ded4794cd1d5750aec2cdda262"
+    },
+    {
+      "src": "919f8ef6c87d623dad0c47a6cbaf1c88",
+      "dst": "02ef296f43fe5db6b3222b5e6b291153"
+    },
+    {
+      "src": "919f8ef6c87d623dad0c47a6cbaf1c88",
+      "dst": "5bafdd5791d402b1ef85d44892bc89bc"
+    },
+    {
+      "src": "921dacabd4dd2e764530d187eee78741",
+      "dst": "8489f4d825abdc3475f973e027051858"
+    },
+    {
+      "src": "5915840212d68f6100129634f5c81c31",
+      "dst": "6d20ba98dba7793c1d313a985c64d599"
+    },
+    {
+      "src": "b59b50e8423b4bfba3cba25de33f176d",
+      "dst": "994cc1f5007d98fba17ae84dbffe0712"
+    },
+    {
+      "src": "08fcb1b1d7d400258d661491bbd80cb1",
+      "dst": "bb3c658b6179c988e3db01f99348554a"
+    },
+    {
+      "src": "d0bcc12795fb48b265480be85140fe18",
+      "dst": "5de748e9973e6e59fdaa4a1039e55de9"
+    },
+    {
+      "src": "44ed651fafd8d1d3631b36b36e7ea7ca",
+      "dst": "5de748e9973e6e59fdaa4a1039e55de9"
+    },
+    {
+      "src": "aac2747aa8ac8c066f8a928723256e0e",
+      "dst": "5de748e9973e6e59fdaa4a1039e55de9"
+    },
+    {
+      "src": "626dadb21e5687c5d6eee66528ac3df9",
+      "dst": "c02c2d60d971eb049f4d9d92819c7c4d"
+    },
+    {
+      "src": "c5fb034ee00d4548da478cc6591a076b",
+      "dst": "82b13ddde576471a354ac5ed6d79a481"
+    },
+    {
+      "src": "867f032384c129af327e8c6c3f6865f9",
+      "dst": "aa9f9bcbfb3030fe06f5fb0884bcfbfa"
+    },
+    {
+      "src": "61eb112e5ef6ecfd2ef8c5fafcd7a9bb",
+      "dst": "99d7f4c92994b02ec9fa8484e3ae3b2b"
+    },
+    {
+      "src": "76a62aa0a06feacb660c12b2d8435465",
+      "dst": "41fc5f8d46bf6f20020f5ce4e55e3e3f"
+    },
+    {
+      "src": "7185ddaca3337f53114177dc76e0afae",
+      "dst": "a0eaa4804fbeaed19928fbe09593e59b"
+    },
+    {
+      "src": "919f8ef6c87d623dad0c47a6cbaf1c88",
+      "dst": "75d86e057bda454b76dc90bc4157861d"
+    },
+    {
+      "src": "a7707f330218aaaa5d13567fa8e7f722",
+      "dst": "12a4e257b25c1461a75fd16f5a46237d"
+    },
+    {
+      "src": "7d95b954bcb3a7186c60c12de93bb8db",
+      "dst": "27679ce4cd79f9d31490f8b917ddfadd"
+    },
+    {
+      "src": "919205b39a4ebf821ff37e5c611c9d22",
+      "dst": "39ccc35311d75df9b5fa545ab6b55d90"
+    },
+    {
+      "src": "d2f38ea8971901856d3866049732a07a",
+      "dst": "2a11c1a4da0ba4cd85201392a1183c21"
+    },
+    {
+      "src": "d33e898691eb0466abf8cb5d78158893",
+      "dst": "0c062d561cfd69a2542d0af5d97aa984"
+    },
+    {
+      "src": "970faa6c1dc76f9253760113f96fca38",
+      "dst": "ec172f39efd848fb7b1d41bb2a4c9c62"
+    },
+    {
+      "src": "232603230e1b35653e10419c1d1623f6",
+      "dst": "1917cc38440aa91bac4d8c9300e9b043"
+    },
+    {
+      "src": "fda3c56c27d535b21e7d4ebc5e27f133",
+      "dst": "7f307ae9f3e4746b8e9e86b94f9644ed"
+    },
+    {
+      "src": "8e4bc4b585cacb69cebfff83ea1a098f",
+      "dst": "bf3cca92b9c1bd2e14d9739791d11126"
+    },
+    {
+      "src": "16a199d9be8faef50a4871ffe5d7ee97",
+      "dst": "51192f2f86c3c1dece7824d67cb486b2"
+    },
+    {
+      "src": "9deadf36d7491981c8d15945a3af73cd",
+      "dst": "cd41ae22269357263221cd378bd3304c"
+    },
+    {
+      "src": "235810a0562a58a89046f62bda8575c4",
+      "dst": "3dc78e1691be7553d412d3b0868fc602"
+    },
+    {
+      "src": "8503c44241466af558754d5148686d07",
+      "dst": "df6266b86e12cdd053f96283cb5a4eec"
+    },
+    {
+      "src": "2ee343a2c5bcaad666d55571beb61269",
+      "dst": "05a8365614277bb5f55f8ce2a7c6a3d2"
+    },
+    {
+      "src": "95f39ffa5ac1a71b1c730ca2ecf6f37b",
+      "dst": "f7ae7ff434df86b37c9832148ff765ef"
+    },
+    {
+      "src": "da3569418cd8167c4d256d34aaadd95c",
+      "dst": "c634e14d2568358f06ac4fbf43a8bcd3"
+    },
+    {
+      "src": "da3569418cd8167c4d256d34aaadd95c",
+      "dst": "9958b2314627abfa0027586173f5c59e"
+    },
+    {
+      "src": "62672f6043c1d0940f26a67c9c5b9944",
+      "dst": "ea78f72c6b4be1aec0505ad36e74fa7a"
+    },
+    {
+      "src": "fda3c56c27d535b21e7d4ebc5e27f133",
+      "dst": "2b92131faca16952814e5c385696ee08"
+    },
+    {
+      "src": "b352195683f1ea410d34af752600d2a6",
+      "dst": "0d38f2ebc50a57ffa99bd8c00e48c72e"
+    },
+    {
+      "src": "a1294c5b4b0a8c33765b2851be4bea3f",
+      "dst": "ab4e004812b1892db20ce854c725137a"
+    },
+    {
+      "src": "fda3c56c27d535b21e7d4ebc5e27f133",
+      "dst": "5744c876ad6edbca7a42e9e9a89ac5d6"
+    },
+    {
+      "src": "9deadf36d7491981c8d15945a3af73cd",
+      "dst": "fd83ccc154af10316476859db7c5011e"
+    },
+    {
+      "src": "415762280734c88e81cdee4771ded85a",
+      "dst": "1917cc38440aa91bac4d8c9300e9b043"
+    },
+    {
+      "src": "733978647f9aa143083f24c990c07bd9",
+      "dst": "2a11c1a4da0ba4cd85201392a1183c21"
+    },
+    {
+      "src": "83d38060899f797e0618811b0601df61",
+      "dst": "9e7979494d8bfa7fb7b1c0551656e091"
+    }
+  ],
+  "definitions": {
+    "chords": [
+      [
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "inlet",
+          "label": "note",
+          "params": null
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "gain",
+          "label": "range",
+          "params": [
+            {
+              "name": "g",
+              "value": {
+                "type": "number",
+                "value": 10
+              },
+              "written": "10"
+            }
+          ]
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "create",
+          "quantity": 3,
+          "node": "quantizer",
+          "label": null,
+          "params": null
+        },
+        {
+          "action": "connect",
+          "type": "M1",
+          "inlet": "f"
+        },
+        {
+          "action": "create",
+          "quantity": 3,
+          "node": "osc",
+          "label": null,
+          "params": [
+            {
+              "name": "shape",
+              "value": {
+                "type": "symbol",
+                "value": "square"
+              },
+              "written": "square"
+            },
+            {
+              "name": "f",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "written": "0"
+            },
+            {
+              "name": "g",
+              "value": {
+                "type": "number",
+                "value": 0
+              },
+              "written": "0"
+            }
+          ]
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "filter",
+          "label": null,
+          "params": null
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "outlet",
+          "label": null,
+          "params": null
+        }
+      ],
+      [
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "inet",
+          "label": "gate",
+          "params": null
+        },
+        {
+          "action": "connect",
+          "type": "M1"
+        },
+        {
+          "action": "create",
+          "quantity": 1,
+          "node": "adsr",
+          "label": null,
+          "params": null
+        },
+        {
+          "action": "connect",
+          "type": "M1",
+          "inlet": "g"
+        },
+        {
+          "action": "select",
+          "node": "osc",
+          "label": null,
+          "params": null
+        }
+      ]
+    ]
+  },
+  "modules": {
+    "clockdiv": {
+      "package": "@t4sty/cecile-clock-divider",
+      "version": "1.0.0",
+      "kind": "worklet",
+      "integrity": "sha256-S3QU1vZaNhDasvlL9+GGoZN3J5rF1eemwG1zxXu5Edg="
+    },
+    "clockmul": {
+      "package": "@t4sty/cecile-clock-multiplier",
+      "version": "1.0.0",
+      "kind": "worklet",
+      "integrity": "sha256-iETHeAiN/i/gsIXcjHn2GGGmnQG6FG5cibElwiM+p4s="
+    },
+    "shift-register": {
+      "package": "@t4sty/cecile-shift-register",
+      "version": "1.0.1",
+      "kind": "worklet",
+      "integrity": "sha256-J8M/PlTxKUi8U6LUh2rh3PnD57LouU8QDxGPG9eW4Ow="
+    },
+    "euclid": {
+      "package": "@t4sty/cecile-euclid",
+      "version": "2.0.0",
+      "kind": "worklet",
+      "integrity": "sha256-nei21jDyXvip2Fkxqa955EG3gn/PW0DdRwIVZ7m6THY="
+    }
+  }
+}
