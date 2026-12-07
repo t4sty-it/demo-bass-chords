@@ -129,7 +129,8 @@
         "x": 335,
         "y": 461
       },
-      "parentId": "cd3f997bf75737820cc6ed7d43ddc368"
+      "parentId": "cd3f997bf75737820cc6ed7d43ddc368",
+      "label": "accent"
     },
     {
       "id": "c619b448142e792c975fd86e462ad489",
@@ -448,6 +449,14 @@
         "y": 363
       },
       "parentId": "8e41378bc1e48999a969d079aa69d105"
+    },
+    {
+      "id": "a25bc8ec76958818abc00e1467940857",
+      "name": "gain",
+      "position": {
+        "x": 1413,
+        "y": 336
+      }
     }
   ],
   "params": [
@@ -567,8 +576,8 @@
       "dataType": "number",
       "min": -1,
       "max": 65535,
-      "written": "14",
-      "value": 14
+      "written": "0",
+      "value": 0
     },
     {
       "id": "c06eb00ee1e542e8cb0acce7e0279e80",
@@ -578,8 +587,8 @@
       "dataType": "number",
       "min": 0,
       "max": 1,
-      "written": ".1",
-      "value": 0.1
+      "written": ".5",
+      "value": 0.5
     },
     {
       "id": "b397dcb615a25fe1c09e3a8a55c6b69c",
@@ -2325,6 +2334,29 @@
       "name": "output",
       "dataType": "signal",
       "type": "output"
+    },
+    {
+      "id": "340ee417628dcf983786cea71d1cbf0c",
+      "parentId": "a25bc8ec76958818abc00e1467940857",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "071c297c1725c5859647844f92461d9d",
+      "parentId": "a25bc8ec76958818abc00e1467940857",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": ".5",
+      "value": 0.5
+    },
+    {
+      "id": "54377ca3e92edcad243e546ace02de90",
+      "parentId": "a25bc8ec76958818abc00e1467940857",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
     }
   ],
   "edges": [
@@ -2379,10 +2411,6 @@
     {
       "src": "3a7034da168fda263eadd756d11f0e06",
       "dst": "41c2ca813cf7b382af51085064c069a6"
-    },
-    {
-      "src": "420ee325d42b945290cbc3aad98b8d9f",
-      "dst": "0c062d561cfd69a2542d0af5d97aa984"
     },
     {
       "src": "7b344bc02b2d05666db63c21b207f085",
@@ -2555,6 +2583,14 @@
     {
       "src": "83d38060899f797e0618811b0601df61",
       "dst": "9e7979494d8bfa7fb7b1c0551656e091"
+    },
+    {
+      "src": "420ee325d42b945290cbc3aad98b8d9f",
+      "dst": "340ee417628dcf983786cea71d1cbf0c"
+    },
+    {
+      "src": "54377ca3e92edcad243e546ace02de90",
+      "dst": "0c062d561cfd69a2542d0af5d97aa984"
     }
   ],
   "definitions": {
