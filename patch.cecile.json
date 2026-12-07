@@ -155,7 +155,7 @@
       "name": "inlet",
       "position": {
         "x": 148.5,
-        "y": 193
+        "y": 125.375
       },
       "parentId": "adf43973687563a949f439dde8676a15",
       "label": "note"
@@ -165,7 +165,7 @@
       "name": "gain",
       "position": {
         "x": 398.5,
-        "y": 193
+        "y": 125.375
       },
       "parentId": "adf43973687563a949f439dde8676a15",
       "label": "range"
@@ -175,7 +175,7 @@
       "name": "quantizer",
       "position": {
         "x": 648.5,
-        "y": 193
+        "y": 125.375
       },
       "parentId": "adf43973687563a949f439dde8676a15"
     },
@@ -184,7 +184,7 @@
       "name": "quantizer",
       "position": {
         "x": 648.5,
-        "y": 332
+        "y": 264.375
       },
       "parentId": "adf43973687563a949f439dde8676a15"
     },
@@ -193,7 +193,7 @@
       "name": "quantizer",
       "position": {
         "x": 648.5,
-        "y": 471
+        "y": 403.375
       },
       "parentId": "adf43973687563a949f439dde8676a15"
     },
@@ -202,7 +202,7 @@
       "name": "oscillator",
       "position": {
         "x": 898.5,
-        "y": 193
+        "y": 125.375
       },
       "parentId": "adf43973687563a949f439dde8676a15"
     },
@@ -211,7 +211,7 @@
       "name": "oscillator",
       "position": {
         "x": 898.5,
-        "y": 310
+        "y": 242.375
       },
       "parentId": "adf43973687563a949f439dde8676a15"
     },
@@ -220,7 +220,7 @@
       "name": "oscillator",
       "position": {
         "x": 898.5,
-        "y": 427
+        "y": 359.375
       },
       "parentId": "adf43973687563a949f439dde8676a15"
     },
@@ -229,7 +229,7 @@
       "name": "outlet",
       "position": {
         "x": 1581.5,
-        "y": 250
+        "y": 182.375
       },
       "parentId": "adf43973687563a949f439dde8676a15"
     },
@@ -238,7 +238,7 @@
       "name": "inlet",
       "position": {
         "x": 148.5,
-        "y": 650
+        "y": 582.375
       },
       "parentId": "adf43973687563a949f439dde8676a15",
       "label": "gate"
@@ -248,7 +248,7 @@
       "name": "adsr",
       "position": {
         "x": 864.5,
-        "y": 652
+        "y": 584.375
       },
       "parentId": "adf43973687563a949f439dde8676a15"
     },
@@ -257,7 +257,7 @@
       "name": "gain",
       "position": {
         "x": 1135.5,
-        "y": 192.5
+        "y": 124.875
       },
       "parentId": "adf43973687563a949f439dde8676a15"
     },
@@ -266,7 +266,7 @@
       "name": "filter",
       "position": {
         "x": 1351.5,
-        "y": 187.5
+        "y": 119.875
       },
       "parentId": "adf43973687563a949f439dde8676a15"
     },
@@ -275,7 +275,7 @@
       "name": "gain",
       "position": {
         "x": 1581,
-        "y": 192
+        "y": 124.375
       },
       "parentId": "adf43973687563a949f439dde8676a15"
     },
@@ -284,7 +284,7 @@
       "name": "constant",
       "position": {
         "x": 368,
-        "y": 332
+        "y": 264.375
       },
       "parentId": "adf43973687563a949f439dde8676a15"
     },
@@ -292,8 +292,8 @@
       "id": "1349ee07b4677f0b931dd0098ca9cc22",
       "name": "oscillator",
       "position": {
-        "x": 1172,
-        "y": 522
+        "x": 1209,
+        "y": 461.375
       },
       "parentId": "adf43973687563a949f439dde8676a15"
     },
@@ -302,7 +302,7 @@
       "name": "constant",
       "position": {
         "x": 364,
-        "y": 465
+        "y": 397.375
       },
       "parentId": "adf43973687563a949f439dde8676a15"
     },
@@ -457,6 +457,52 @@
         "x": 1413,
         "y": 336
       }
+    },
+    {
+      "id": "1861c5f59a4a32e23cf41509d14ee6af",
+      "name": "oscillator",
+      "position": {
+        "x": 1268,
+        "y": 623.125
+      },
+      "parentId": "adf43973687563a949f439dde8676a15",
+      "label": "lfo"
+    },
+    {
+      "id": "023a15d1a9c9c977b5c8933ca88b03bf",
+      "name": "adsr",
+      "position": {
+        "x": 657,
+        "y": 720.125
+      },
+      "parentId": "adf43973687563a949f439dde8676a15"
+    },
+    {
+      "id": "e59c1728eda23a0610a26844a22e0390",
+      "name": "gain",
+      "position": {
+        "x": 1508,
+        "y": 615.125
+      },
+      "parentId": "adf43973687563a949f439dde8676a15"
+    },
+    {
+      "id": "54d2b13b5d84ee333c4ae672eec0ab2a",
+      "name": "noise",
+      "position": {
+        "x": 191,
+        "y": 681
+      },
+      "parentId": "adf43973687563a949f439dde8676a15"
+    },
+    {
+      "id": "ba98aa301459919f437e8c8119a9fa5d",
+      "name": "samphold",
+      "position": {
+        "x": 441,
+        "y": 681
+      },
+      "parentId": "adf43973687563a949f439dde8676a15"
     }
   ],
   "params": [
@@ -2357,6 +2403,171 @@
       "name": "output",
       "dataType": "signal",
       "type": "output"
+    },
+    {
+      "id": "6bab562f496c4ba8d0f20b11139b6515",
+      "parentId": "1861c5f59a4a32e23cf41509d14ee6af",
+      "name": "shape",
+      "dataType": "string",
+      "type": "input",
+      "options": [
+        {
+          "label": "Sine",
+          "value": "sine"
+        },
+        {
+          "label": "Triangle",
+          "value": "triangle"
+        },
+        {
+          "label": "Square",
+          "value": "square"
+        },
+        {
+          "label": "Sawtooth",
+          "value": "sawtooth"
+        }
+      ],
+      "value": "sine"
+    },
+    {
+      "id": "e8007f9f0e77ea2d8eddc46e02ecf372",
+      "parentId": "1861c5f59a4a32e23cf41509d14ee6af",
+      "name": "frequency",
+      "unit": "hz",
+      "dataType": "number",
+      "type": "input",
+      "written": "10",
+      "value": 10
+    },
+    {
+      "id": "8c2276ddfc4bf1c70ec43fbbb12f36bc",
+      "parentId": "1861c5f59a4a32e23cf41509d14ee6af",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "3cc162d47c5338950372253b184e8611",
+      "parentId": "1861c5f59a4a32e23cf41509d14ee6af",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "7eea1edc18106bb71530ba97e46526f4",
+      "parentId": "023a15d1a9c9c977b5c8933ca88b03bf",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "6426a5edcf2333d846b97ba442bdcb7e",
+      "parentId": "023a15d1a9c9c977b5c8933ca88b03bf",
+      "name": "attack",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "82f7cbe3715e026b6ca830a1d5db4e13",
+      "parentId": "023a15d1a9c9c977b5c8933ca88b03bf",
+      "name": "decay",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "1s",
+      "value": 1
+    },
+    {
+      "id": "b8d1eed0ae4016773e83086d7359dd3f",
+      "parentId": "023a15d1a9c9c977b5c8933ca88b03bf",
+      "name": "sustain",
+      "type": "input",
+      "dataType": "number",
+      "written": "0",
+      "value": 0
+    },
+    {
+      "id": "432333107cdb9f82b6d50d8c9d2d0c9b",
+      "parentId": "023a15d1a9c9c977b5c8933ca88b03bf",
+      "name": "release",
+      "unit": "s",
+      "type": "input",
+      "dataType": "number",
+      "written": "1s",
+      "value": 1
+    },
+    {
+      "id": "3453ad90f185ba91396a494a8ec04770",
+      "parentId": "023a15d1a9c9c977b5c8933ca88b03bf",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "5d93ec7241ba5be4f0781a619ff6ef06",
+      "parentId": "e59c1728eda23a0610a26844a22e0390",
+      "name": "input",
+      "dataType": "signal",
+      "type": "input"
+    },
+    {
+      "id": "556d2c9deb7e319c823bc8d643ed14b5",
+      "parentId": "e59c1728eda23a0610a26844a22e0390",
+      "name": "gain",
+      "dataType": "number",
+      "type": "input",
+      "written": "300",
+      "value": 300
+    },
+    {
+      "id": "b49441b29523e077dba9d63b24d2c513",
+      "parentId": "e59c1728eda23a0610a26844a22e0390",
+      "name": "output",
+      "dataType": "signal",
+      "type": "output"
+    },
+    {
+      "id": "fa7e459a38ee25a8a23cf99d4bf9240a",
+      "parentId": "54d2b13b5d84ee333c4ae672eec0ab2a",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
+    },
+    {
+      "id": "c4c4c16733c37feb938a4daa7e89028f",
+      "parentId": "ba98aa301459919f437e8c8119a9fa5d",
+      "name": "input",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "a4c083f688756be6704964e8b8475d24",
+      "parentId": "ba98aa301459919f437e8c8119a9fa5d",
+      "name": "threshold",
+      "type": "input",
+      "dataType": "number",
+      "written": ".80",
+      "value": 0.8
+    },
+    {
+      "id": "c14896e928eb414926dc1bf17e3fd9f0",
+      "parentId": "ba98aa301459919f437e8c8119a9fa5d",
+      "name": "trigger",
+      "type": "input",
+      "dataType": "signal"
+    },
+    {
+      "id": "f9967c59fc279b5d6de10d8368dd5bf9",
+      "parentId": "ba98aa301459919f437e8c8119a9fa5d",
+      "name": "output",
+      "type": "output",
+      "dataType": "signal"
     }
   ],
   "edges": [
@@ -2591,6 +2802,30 @@
     {
       "src": "54377ca3e92edcad243e546ace02de90",
       "dst": "0c062d561cfd69a2542d0af5d97aa984"
+    },
+    {
+      "src": "3453ad90f185ba91396a494a8ec04770",
+      "dst": "8c2276ddfc4bf1c70ec43fbbb12f36bc"
+    },
+    {
+      "src": "3cc162d47c5338950372253b184e8611",
+      "dst": "5d93ec7241ba5be4f0781a619ff6ef06"
+    },
+    {
+      "src": "b49441b29523e077dba9d63b24d2c513",
+      "dst": "27679ce4cd79f9d31490f8b917ddfadd"
+    },
+    {
+      "src": "fa7e459a38ee25a8a23cf99d4bf9240a",
+      "dst": "c4c4c16733c37feb938a4daa7e89028f"
+    },
+    {
+      "src": "f9967c59fc279b5d6de10d8368dd5bf9",
+      "dst": "7eea1edc18106bb71530ba97e46526f4"
+    },
+    {
+      "src": "08fcb1b1d7d400258d661491bbd80cb1",
+      "dst": "c14896e928eb414926dc1bf17e3fd9f0"
     }
   ],
   "definitions": {
